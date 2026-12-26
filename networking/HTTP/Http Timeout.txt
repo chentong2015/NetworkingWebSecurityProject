@@ -10,6 +10,5 @@ Time period in which a client should establish a connection with a server.
 Socket timeout 交换数据包的间隔Timeout
 Maximum time of inactivity between two data packets when exchanging data with a server.
 
-
-Read timeout / Response timeout 接受返回数据的Timeout
+Response timeout 接受返回数据的Timeout
 Time period until a response is received

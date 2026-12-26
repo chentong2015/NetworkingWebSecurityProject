@@ -1,0 +1,25 @@
+1XX - 信息型，服务器收到请求，需要请求者继续操作
+
+2XX - 成功型，请求成功收到，理解并处理
+    200 - OK 客户端请求成功
+    201 - Created 文档创建成功,比如新增一个user成功
+    202 - Accepted 请求已被接受，但相应的操作可能尚未完成
+
+3XX - 重定向，需要进一步的操作以完成请求
+    301 - Moved Permanently 永久重定向，不保证请求方法，缓存重定向关系并优化资源
+    302 - Found 临时重定向，不保证请求方法
+    307 - Temporary Redirect 临时重定向，保证请求方法
+    308 - Permanent Redirect 永久重定向，保证请求方法，缓存重定向关系并优化资源
+
+4XX - 客户端错误，请求包含语法错误或无法完成请求
+    400 - Bad Request 客户端请求有语法错误，不能被服务器所理解
+    401 - Unauthorized 请求未经认证，用户Auth登录失败
+    403 - Forbidden 服务端禁止访问，用户没有Role角色授权
+    404 - Not Found 请求资源不存在
+    405 - Method Not Allowed 无效的HTTP请求类型对请求的URL进行了请求
+    406 - Not Acceptable 服务器不支持请求的content type
+    413 - Request Entity Too Large 请求体太大不支持, 上传文件超出限定
+
+5XX - 服务器错误，服务器在处理请求的过程中发生了错误
+    500 - Internal Server Error 服务器内部发生错误
+    503 - Server Unavailable 可能被异常关闭导致不能处理请求
