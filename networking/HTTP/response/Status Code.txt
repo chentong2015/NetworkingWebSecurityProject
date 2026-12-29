@@ -7,7 +7,7 @@
 
 3XX - 重定向，需要进一步的操作以完成请求
     301 - Moved Permanently 永久重定向，不保证请求方法，缓存重定向关系并优化资源
-    302 - Found 临时重定向，不保证请求方法
+    302 - Found             临时重定向，不保证请求方法
     307 - Temporary Redirect 临时重定向，保证请求方法
     308 - Permanent Redirect 永久重定向，保证请求方法，缓存重定向关系并优化资源
 
